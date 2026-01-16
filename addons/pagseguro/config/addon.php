@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 /* 
  [===========                                 ===========]
  [          =   +-+-+-+-+-+-+ +-+-+-+-+-+-+   =          ]
@@ -50,11 +50,11 @@
 
 return array(
 
-	'EmailPagSeguro' 		=> 'seu-email@mail.com', // Seu E-mail do PagSeguro.
+	'EmailPagSeguro' 		=> getenv('PAGSEGURO_EMAIL') ?: 'seu-email@mail.com', // Seu E-mail do PagSeguro.
 
-	'TokenPagseguro' 		=> 'SEU TOKEN PAGSEGURO', // Seu token do PagSeguro.
+	'TokenPagseguro' 		=> getenv('PAGSEGURO_TOKEN_PRODUCTION') ?: 'SEU TOKEN PAGSEGURO', // Seu token do PagSeguro.
 
-	'TokenPagseguroSandbox' => 'SEU TOKEN DO SANDBOX', // Seu token do sandbox PagSeguro.
+	'TokenPagseguroSandbox' => getenv('PAGSEGURO_TOKEN_SANDBOX') ?: 'SEU TOKEN DO SANDBOX', // Seu token do sandbox PagSeguro.
 
 	'Promotion' 			=> 0, // Adicione aqui o bônus de porcentagem que deseja nas doações, exemplo caso insira 100 as doações receberão o dobro em Créditos.
 
